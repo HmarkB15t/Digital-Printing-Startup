@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPress | Modern Digital Printing Startup</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Pixel<span>Press</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">How It Works</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#quote" class="btn-nav">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge">Fast • High-Resolution • Eco-Friendly</span>
+            <h1>Your Ideas, Printed with <span class="gradient-text">CMYK Precision.</span></h1>
+            <p>Next-generation digital printing for startups, creators, and businesses. From custom packaging to large-format banners—delivered straight to your door.</p>
+            <div class="hero-buttons">
+                <a href="#quote" class="btn-primary">Start Printing</a>
+                <a href="#services" class="btn-secondary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What We Print</h2>
+            <p class="section-subtitle">Vibrant colors, sharp details, and zero minimum order quantities.</p>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <div class="cmyk-dot cyan"></div>
+                    <h3>Business Essentials</h3>
+                    <p>Matte, glossy, or textured business cards, letterheads, and brochures that make a lasting first impression.</p>
+                </div>
+                <div class="card">
+                    <div class="cmyk-dot magenta"></div>
+                    <h3>Custom Packaging</h3>
+                    <p>Short-run mailer boxes, product labels, and die-cut stickers tailored for modern e-commerce brands.</p>
+                </div>
+                <div class="card">
+                    <div class="cmyk-dot yellow"></div>
+                    <h3>Large Format & Merch</h3>
+                    <p>Weather-resistant vinyl banners, event posters, standees, and custom printed apparel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="grid-3">
+                <div class="step">
+                    <span class="step-num">01</span>
+                    <h3>Upload Your Design</h3>
+                    <p>Send us your PDF, AI, or high-res PNG file. Our team checks bleed and resolution for free.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">02</span>
+                    <h3>Choose Paper & Finish</h3>
+                    <p>Select from recycled stock, heavy cardstock, matte lamination, or spot UV coating.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">03</span>
+                    <h3>24-Hour Dispatch</h3>
+                    <p>Printed on industrial digital presses and shipped directly to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Starter Bundles</h2>
+            <div class="grid-3">
+                <div class="price-card">
+                    <h3>Creator Pack</h3>
+                    <div class="price">₹999 <span>/ pack</span></div>
+                    <ul>
+                        <li>100 Matte Business Cards</li>
+                        <li>50 Die-Cut Vinyl Stickers</li>
+                        <li>Free Digital Proofing</li>
+                    </ul>
+                    <a href="#quote" class="btn-secondary">Select Pack</a>
+                </div>
+                <div class="price-card featured">
+                    <span class="popular-tag">Most Popular</span>
+                    <h3>Startup Launch</h3>
+                    <div class="price">₹2,499 <span>/ pack</span></div>
+                    <ul>
+                        <li>250 Textured Business Cards</li>
+                        <li>100 A4 Tri-Fold Brochures</li>
+                        <li>200 Product Packaging Labels</li>
+                        <li>Express Delivery</li>
+                    </ul>
+                    <a href="#quote" class="btn-primary">Select Pack</a>
+                </div>
+                <div class="price-card">
+                    <h3>Event Kit</h3>
+                    <div class="price">₹3,999 <span>/ pack</span></div>
+                    <ul>
+                        <li>2 Roll-Up Standees</li>
+                        <li>500 Flyers (A5 Glossy)</li>
+                        <li>10 Custom Printed T-Shirts</li>
+                    </ul>
+                    <a href="#quote" class="btn-secondary">Select Pack</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote / Contact Section -->
+    <section id="quote" class="quote-section">
+        <div class="container quote-box">
+            <h2>Request a Custom Print Quote</h2>
+            <p>Need a custom size or bulk order? Tell us what you need and we'll reply within 2 hours.</p>
+            <form action="https://formspree.io" method="POST" class="quote-form">
+                <input type="text" name="name" placeholder="Your Name / Brand" required>
+                <input type="email" name="email" placeholder="Work Email" required>
+                <select name="service" required>
+                    <option value="" disabled selected>Select Print Service</option>
+                    <option value="cards">Business Cards & Stationery</option>
+                    <option value="packaging">Custom Packaging & Stickers</option>
+                    <option value="large">Banners & Posters</option>
+                    <option value="other">Other Custom Order</option>
+                </select>
+                <textarea name="details" rows="4" placeholder="Quantity, paper type, dimensions, or link to design file..." required></textarea>
+                <button type="submit" class="btn-primary">Get Instant Estimate</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 PixelPress Digital Printing. All rights reserved.</p>
+            <p>Built & Hosted on GitHub Pages</p>
+        </div>
+    </footer>
+
+</body>
+</html>
