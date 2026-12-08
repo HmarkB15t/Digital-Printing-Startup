@@ -1,5 +1,10 @@
 /* Reset & Base Styles */
+h1 {
+    color: olive;
+}
+
 * {
+
     margin: 0;
     padding: 0;
     box-sizing: border-box;
