@@ -1,7 +1,7 @@
-h1 { 
-    color: Black;
-    background color: grey;
-   }
-p { 
-   color: olive green;
-}
+
+h1 {
+    font-size: 60px;
+    font-weight: 900;
+    font-family: "Bokor", system-ui;
+    text-align: center;
+} 
